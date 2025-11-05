@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENDURAGYM</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+</head>
+<style>
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;/*ทำให้ไม่เเสดงของที่อยู่นอกขอบใน เเกน x */
+}
+
+.start{
+    background-image: url(img/gym.png); height: 100vh; width: 100%;
+    background-size: cover;
+    height: 750px;
+    background-repeat: no-repeat;
+}
+
+.enduragym{
+    background-color: rgb(255, 255, 255);height: 35px;
+    display: flex;
+    justify-content: center;
+    font-size: 1rem;
+}
+.enduragym h1{
+    margin-top: -1px;
+}
+.home{
+    display:grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+
+.middle{
+    padding-top: 250px;
+    color: white;
+}
+.home img{
+    width: 100px;
+}
+
+.welcome{
+    font-size: 50px ;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.recommend{
+    color: rgb(230, 230, 230);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.shop button{
+    margin-top: 20px;
+    width: 150px; height: 40px;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: black;
+    transition: all 0.3 ease;
+}
+.shop button:hover{
+    border-color: aliceblue;
+    color: white;
+    transform: scale(1.1);
+    background: rgb(0,0, 0,0.01);
+
+}
+.NEW-IN{
+    padding-left: 50px;
+    padding-bottom: 50px ;
+}
+.NEW-IN h1{
+    font-size: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.NEW-IN p{
+    font-size: 20px;
+    color: rgb(74, 74, 74);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.new-collection{
+    margin-top: 50px;
+}
+.collection{
+    display: flex;
+    gap: 10px;
+    animation: spin 10s infinite linear;
+}
+.collection img{
+    width: 500px;height: auto;
+    
+    
+}
+@keyframes spin {
+    from {translate: 0;}
+    to {translate: -100%;}
+}
+
+.gymstyle{
+    padding: 0 100PX;
+    background-color: rgb(165, 165, 165);margin: 50px; border-radius: 40px;
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+.tree-collection img{
+    width: 100px; height: auto;
+    
+}
+.tree-collection-img1{
+    transition: all 0.3s;
+}
+.tree-collection-img1:hover{
+    transform: scale(1.1);
+}
+.tree-collection-img2{
+    transition: all 0.3s;
+}
+.tree-collection-img2:hover{
+    transform: scale(1.1);
+}
+.tree-collection-img3{
+    transition: all 0.3s;
+}
+.tree-collection-img3:hover{
+    transform: scale(1.1);
+}
+
+.big-collection img{
+    border-radius: 10px;
+    width: 500px;height: auto; 
+}
+.all{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.gymstylered{
+    padding: 0 100PX;
+    background-color: rgb(165, 165, 165);margin: 50px; border-radius: 40px;
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+.tree-collectionred img{
+    width: 100px; height: auto;
+    
+}
+.tree-collection-img1red{
+    transition: all 0.3s;
+}
+.tree-collection-img1red:hover{
+    transform: scale(1.1);
+}
+.tree-collection-img2red{
+    transition: all 0.3s;
+}
+.tree-collection-img2red:hover{
+    transform: scale(1.1);
+}
+.tree-collection-img3red{
+    transition: all 0.3s;
+}
+.tree-collection-img3red:hover{
+    transform: scale(1.1);
+}
+
+.big-collectionred img{
+    border-radius: 10px;
+    width: 500px;height: auto; 
+}
+.allred{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer{
+    display: flex;
+    flex-direction: column; /*เรียงเเนวตั้ง*/
+    justify-content: center;/*จัดให้อยู่กลางเเนวตั้ง*/
+    align-items: center;/*จัดให้อยู่กลางเเนวนอน*/
+}
+
+.about{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+
+.contect{
+    gap: 20px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+
+}
+.contect a p{
+    padding-left: 15px;
+}
+
+.contect a {
+    display: flex;
+    height: 50px; width: 50px;
+    font-size: 20px;
+    text-decoration: none;
+    color: black;
+    
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0 8px 12px rgb(0, 0, 0,0.2);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+.contect a:hover{
+    width: 150px;
+}
+
+
+.contect a img{
+    width: 50px; height: 50px;
+}
+@media (max-width: 800px) {
+    .about{font-size: small;}
+    .NEW-IN{
+        font-size: 50px;
+    }
+    .collection img{width: 400px}
+}
+@media (max-width: 600px) {
+    .about{font-size: small;}
+    .NEW-IN{
+        font-size: 50px;
+    }
+    .collection img{width: 400px}
+    .welcome{
+    font-size: 25px ;color: rgb(255, 255, 255);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.recommend{
+    color: rgb(255, 255, 255); font-size: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.shop button{
+    margin-top: 20px;
+    width: 100px; height: 30px;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);font-size: 10px; }
+    .about{font-size: 8px;}
+    .NEW-IN h1{
+        font-size: 15px;
+    }
+    .NEW-IN p{
+        font-size: 10px;
+    }
+    .collection img{width: 300px}
+    .start{
+    background-image: url(img/gym.png); 
+    background-size: cover;
+    height: 350px;
+    background-position: center top;
+}
+    .home{margin-top: -150px;}
+    .enduragym h1{font-size: 20px; margin-top: 7px;}
+    .new-collection{
+    margin-top: 20px; gap: 5px;}
+    .collection img{
+        width: 100px;margin-top: -45px;
+    }
+    .all h1{font-size: 15px;}
+    .all p{font-size: 10px;}
+    .tree-collection img{width: 50px;}
+    .big-collection img{width: 200px; height: auto;}
+    .allred h1{font-size: 15px;}
+    .allred p{font-size: 10px;}
+    .tree-collectionred img{width: 50px;}
+    .big-collectionred img{width: 200px; height: auto;}
+    .contect a img{width: 25px; height:25px;}
+    .contect a {width: 25px; height: 25px;}
+    .contect a p{font-size: 10px; padding-left: 5px;}
+    .contect a:hover{width: 80px;}
+    .contect {margin-top: 15px;}
+    .namebrand h1{font-size: 20px;}
+    .about h1{font-size: 10px;}
+    
+ 
+
+
+
+}
+
+
+
+</style>
+<body>
+    <div   class="start">
+    <header data-aos="fade-down" class="enduragym">
+        <h1>ENDURAGYM</h1>
+    </header>
+    <div  class="home">
+        <img  src="img/เสื้อENDURAGYM-Photoroom.png" alt="">
+        <div data-aos="fade-left" class="middle">
+            <div class="welcome">WELCOME TO ENDURAGYM BRAND</div>
+            <div class="recommend">Gymbro meet these cool and stylish shirts for muscle freaks like us.</div>
+            <div class="shop"><a href="shop.html"><button>SHOP NEW IN</button></a></div>
+        </div>
+    </div>
+    </div>
+
+    <main  class="new-collection">
+        <div data-aos="zoom-in" class="NEW-IN">
+            <h1>NEW IN</h1>
+            <p>shirt for men gym</p>
+        </div>
+        <div data-aos="fade-left" class="collection">
+            <div><img src="img/product-enduragym/ฮู้ดขาว.jpg" alt=""></div>
+            <div><img src="img/product-enduragym/ฮู้ดดำ.jpg" alt=""></div>
+            <div><img src="img/product-enduragym/ฮู้ดเเเดง.jpg" alt=""></div>
+            <div><img src="img/product-enduragym/เเขนยาวดำ.jpg" alt=""></div>
+            <div><img src="img/product-enduragym/เเขนยาวเเดง.jpg" alt=""></div>
+            <div><img src="img/product-enduragym/เเขนสั้นขาว.jpg" alt=""></div>
+            <div><img src="img/product-enduragym/เเขนสั้นดำ.jpg" alt=""></div>
+            <div><img src="img/product-enduragym/เเขนสั้นเเดง.jpg" alt=""></div>
+        </div>
+    </main>
+    <div data-aos="zoom-in" class="gymstyle">
+        <div class="all">
+            <h1 id="name-collection">BLACK HOODIE ENDURAGYM</h1>
+            <p> ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati, incidunt mollitia eius nesciunt magni ipsum dolorem molestiae officiis architecto facere corporis, ab fugiat nisi suscipit, odio aliquid? Libero, necessitatibus eum?</p>
+            <div class="tree-collection">
+                <img class="tree-collection-img1" src="img/product-enduragym/ฮู้ดดำ.jpg" alt="" onclick="clickstock(0)">
+                <img class="tree-collection-img2" src="img/product-enduragym/เเขนยาวดำ.jpg" alt="" onclick="clickstock(1)">
+                <img class="tree-collection-img3" src="img/product-enduragym/เเขนสั้นดำ.jpg" alt=""onclick="clickstock(2)">
+            </div>
+        </div>
+        <div class="big-collection">
+            <img id="black-hood" src="img/product-enduragym/ฮู้ดดำ.jpg" alt=""  >
+        </div>
+    </div>
+        <div data-aos="zoom-in" class="gymstylered">
+        <div class="allred">
+            <h1 id="name-collectionrad">RAD HOODIE ENDURAGYM</h1>
+            <p> ipsum, dolor sit amet consectetur adipisicing elit. Obcaecati, incidunt mollitia eius nesciunt magni ipsum dolorem molestiae officiis architecto facere corporis, ab fugiat nisi suscipit, odio aliquid? Libero, necessitatibus eum?</p>
+            <div class="tree-collectionred">
+                <img class="tree-collection-img1red" src="img/product-enduragym/ฮู้ดเเเดง.jpg" alt="" onclick="clickstock2(0)">
+                <img class="tree-collection-img2red" src="img/product-enduragym/เเขนยาวเเดง.jpg" alt="" onclick="clickstock2(1)">
+                <img class="tree-collection-img3red" src="img/product-enduragym/เเขนสั้นเเดง.jpg" alt=""onclick="clickstock2(2)">
+            </div>
+        </div>
+        <div class="big-collectionred">
+            <img id="rad-hood" src="img/product-enduragym/ฮู้ดเเเดง.jpg" alt=""  >
+        </div>
+    </div>
+    <div class="footer">
+        <div data-aos="zoom-in" class="namebrand">
+            <h1>ENDURAGYM</h1>
+        </div>
+        <div class="low">
+            <dev data-aos="zoom-out" class="contect">
+                <a class="fb" href="https://www.facebook.com/an.nas.87049?" target="_blank"><img src="img/facebook.jpg" alt=""><p>facebook</p></a>
+                <a class="ig" href="https://www.instagram.com/endura_official?igsh=MXB2ZmsyYWxiM2FlMw==" target="_blank"><img src="img/ig.jpg" alt=""><p>instagram</p></a>
+                <a class="yt" href="https://youtube.com/@annas-d3u?si=ftr3gndvGVYjS0Bz" target="_blank"><img src="img/youtobe.jpg" alt=""><p>youtobe</p></a>
+                <a class="tt" href="https://l.instagram.com/?u=https%3A%2F%2Fwww.tiktok.com%2F%40strongmuslim65%3F_t%3DZS-90z4gkg2nnZ%26_r%3D1&e=AT0dXeXEqcJE4zRbV39JuZR-X4VEv-uGhYmGgdoQzGH1IvC6lU76Dt3hR5P_D5lEcHNDuta7STUa0iYKN8NQ1IK3TWGnXZSk4PvBwdxSz5Oh5iQC9z9oi495kaUH" target="_blank"><img src="img/tiktok.jpg" alt=""><p>tiktok</p></a>
+            </dev>
+        </div>
+    </div>
+    <div  class="about">
+        
+                        <h1>เกี่ยวกับเรา</h1>
+            <p>
+แบรนด์ของเราถูกสร้างขึ้นจาก “ใจของคนรักการออกกำลังกาย”
+เสื้อผ้าทุกชิ้นถูกออกแบบมาเพื่อผู้ชายที่มีเป้าหมาย <br> ชอบพัฒนาตัวเอง
+ไม่ว่าจะอยู่ในยิม หรือใช้ในชีวิตประจำวัน — เราเชื่อว่า “สไตล์ที่ดี” จะช่วยเพิ่มความมั่นใจ <br> และผลักดันให้คุณเป็นเวอร์ชันที่แข็งแกร่งที่สุดของตัวเอง
+
+เราไม่ได้ขายแค่เสื้อ แต่ขาย พลัง ความมุ่งมั่น และตัวตนของคนที่ไม่ยอมแพ้
+
+<br>#TrainHard #StayStrong #BeYourBest</p>
+        
+       
+
+    </div>
+
+
+  <script src="script.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+  AOS.init();
+</script>
+  
+</body>
+</html>
